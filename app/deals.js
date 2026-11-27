@@ -4,7 +4,7 @@
 // "was" is the usual/list price that same source printed next to the sale price.
 // No product, store, price or link appears here that a source did not show.
 
-export const CHECKED = "27 Nov 2026, 19:00 JST";
+export const CHECKED = "27 Nov 2026, 19:35 JST";
 
 export const SOURCES = {
   benzinga: { name: "Benzinga via TradingView", url: "https://www.tradingview.com/news/benzinga:4abf2922c094b:0-black-friday-2026-tech-deals-airpods-pro-3-for-149-65-inch-tvs-for-228-and-laptops-under-450-at-major-retailers/" },
@@ -20,6 +20,17 @@ export const SOURCES = {
   buyvia: { name: "BuyVia Amazon home & kitchen live list", url: "https://www.buyvia.com/deals/black-friday-2026-amazon-home-kitchen-toys-pets/" },
   popsci: { name: "Popular Science Amazon deals", url: "https://www.popsci.com/gear/amazon-black-friday-deals-2026/" },
   houston: { name: "Houston News Network Black Friday ads", url: "https://houstonnewsnetwork.com/black-friday-2026-ads-see-the-ads-and-best-deals-from-amazon-costco-home-depot-walmart-target-and-more" },
+  louisiana: { name: "Louisiana Helpr Black Friday guide", url: "https://www.louisianahelpr.com/gift-guides/black-friday" },
+  kart: { name: "Kart Deals — Walmart toys, checked 27 Nov", url: "https://kart.deals/?store=footlocker-com&store=walmart&category=toys-games&max=25&filters=open" },
+  finance20: { name: "20somethingfinance Amazon Black Friday list", url: "https://20somethingfinance.com/best-amazon-black-friday-deals/" },
+  koupon: { name: "Koupon.ai Alexa device deals", url: "https://www.koupon.ai/articles/deal-news/alexa-device-black-friday-deals-november-18-2026" },
+  savingarena: { name: "SavingArena smart home deals (store pages)", url: "https://www.savingarena.com/blogs/black-friday-smart-home-deals" },
+  hitech: { name: "HiTechReports console deals 2026", url: "https://hitechreports.com/news/black-friday-ps5-xbox-switch-2-console-deals-2026" },
+  gamedaily: { name: "GameDaily — 9 more Black Friday deals", url: "https://gamedaily.com/games/9-more-black-friday-2026-gaming-deals" },
+  ultragamerz: { name: "UltraGamerz — 40 deals under $300, checked 24 Nov", url: "https://www.ultragamerz.com/black-friday-2026-budget-deals-under-300/" },
+  couponflick: { name: "CouponFlick phone deals 2026", url: "https://www.couponflick.com/blogs/black-friday-phone-deals" },
+  phoneprices: { name: "HiTechReports phone deals (TechRadar/Tom's Guide reports)", url: "https://hitechreports.com/news/black-friday-phone-deals-2026" },
+  techcity: { name: "TechCity phone & iPad price guide, checked 18 Nov", url: "https://www.techcityng.com/black-friday-phone-ipad-deals/" },
 };
 
 // verdict thresholds live in verdict.js; "note" is the human evidence for the signal.
@@ -71,4 +82,48 @@ export const DEALS = [
 
   { id: "lego-red-fox", name: "LEGO Creator 3-in-1 Forest Animals: Red Fox", store: "Amazon", cat: "Toys", price: 34.99, was: 49.99, src: "houston", note: "30% off a current LEGO set in Amazon's ad — LEGO rarely passes 30% outside the sale." },
   { id: "lego-bouquet", name: "LEGO Botanicals Tiny Wildflower Bouquet", store: "Amazon", cat: "Toys", price: 11.95, was: 19.99, src: "houston", note: "40% off a stocking-stuffer set; the cheapest verified deal in our whole list." },
+
+  // --- Second sweep, checked 27 Nov 2026 19:35 JST: deeper cuts, thinner categories, second stores ---
+  { id: "bowser-playset", name: "Super Mario Bowser Battle Playset", store: "Macy's", cat: "Toys", price: 12.57, was: 44.99, src: "louisiana", note: "72% off at Macy's through Dec 6 — the deepest toy cut we found anywhere this week." },
+  { id: "lego-minecraft-mansion", name: "LEGO Minecraft Woodland Mansion", store: "Target", cat: "Toys", price: 24.99, was: 49.99, src: "louisiana", note: "Half price at Target through Nov 28; LEGO sets at a clean 50% are rare." },
+  { id: "lego-koenigsegg", name: "LEGO Technic Koenigsegg Jesko Absolut Hypercar", store: "Walmart", cat: "Toys", price: 24.99, was: 49.99, src: "kart", note: "Kart Deals verified it live at Walmart on Nov 26 at exactly half price." },
+  { id: "lego-red-panda", name: "LEGO Creator 3-in-1 Cute Animals: Red Panda", store: "Walmart", cat: "Toys", price: 15, was: 29.99, src: "kart", note: "Half price at Walmart, verified Nov 23 — a $15 LEGO set with a real 50% cut." },
+  { id: "lego-jango-helmet", name: "LEGO Star Wars Jango Fett Helmet", store: "Walmart", cat: "Toys", price: 35, was: 69.99, src: "kart", note: "Display helmet at half price at Walmart, verified Nov 24." },
+  { id: "hotwheels-smashers", name: "Hot Wheels Monster Trucks Neon Smashers Multipack", store: "Walmart", cat: "Toys", price: 15, was: 29.99, src: "kart", note: "Nine vehicles for $15 at Walmart — a verified 50% cut, not a rollback mirage." },
+  { id: "lego-sunflowers", name: "LEGO Sunflowers", store: "Target", cat: "Toys", price: 8.99, was: 14.99, src: "louisiana", note: "40% off at Target through Nov 28; under $9 for a Botanicals set." },
+
+  { id: "blink-outdoor-2cam", name: "Blink Outdoor 2K+ Camera System (2-Camera)", store: "Amazon", cat: "Smart Home", price: 54.99, was: 209.98, src: "finance20", note: "74% off list in Amazon's Black Friday list — the deepest smart-home cut we verified." },
+  { id: "blink-outdoor-xr", name: "Blink Outdoor 4 XR Wireless Camera", store: "Amazon", cat: "Smart Home", price: 58.99, was: 169.99, src: "koupon", note: "Koupon.ai: 65% off, two-year battery, no code needed." },
+  { id: "fire-stick-hd", name: "Amazon Fire TV Stick HD", store: "Amazon", cat: "Smart Home", price: 15.99, was: 39.99, src: "koupon", note: "60% off and the cheapest streamer deal verified this week." },
+  { id: "blink-mini", name: "Blink Mini 2K+ Indoor Camera", store: "Amazon", cat: "Smart Home", price: 15.99, was: 39.99, src: "finance20", note: "60% off in Amazon's own Black Friday list; pet-cam duty for sixteen bucks." },
+  { id: "fire-tv-cube", name: "Amazon Fire TV Cube", store: "Amazon", cat: "Smart Home", price: 89.99, was: 199.99, src: "koupon", note: "55% off; the HT Guys podcast confirms $90 matches the Cube's best-ever price." },
+  { id: "ring-wired-2k", name: "Ring Wired Doorbell 2K Plus", store: "Amazon", cat: "Smart Home", price: 89.99, was: 179.99, src: "koupon", note: "Exactly half price, no code needed, per Koupon.ai's checked list." },
+  { id: "ring-doorbell-pro-costco", name: "Ring Battery Doorbell Pro + Chime", store: "Costco", cat: "Smart Home", price: 149.99, was: 249.99, src: "savingarena", note: "Costco lists it as $100 off through Nov 30 (membership needed) — read on Costco's own terms." },
+  { id: "nest-thermostat", name: "Google Nest Thermostat", store: "Google Store", cat: "Smart Home", price: 89.99, was: 129.99, src: "savingarena", note: "Google Store's own Black Friday price, read 19 Nov: a fair 31%, not a doorbuster." },
+
+  { id: "ac-black-flag", name: "Assassin's Creed Black Flag Resynced (PS5)", store: "Amazon", cat: "Gaming", price: 30, was: 59.99, src: "shift", note: "2nd Shift calls $30 an all-time low for a 2026 release — half price inside launch year." },
+  { id: "victrix-pro", name: "Turtle Beach Victrix Pro BFG Reloaded Controller", store: "PlayStation Direct", cat: "Gaming", price: 129.99, was: 209.99, src: "gamedaily", note: "GameDaily read $129.99 (was $209.99) on PlayStation Direct's deals page through Nov 30." },
+  { id: "pulse-elite", name: "PlayStation PULSE Elite Wireless Headset", store: "PlayStation Direct", cat: "Gaming", price: 109, was: 149, src: "gamedaily", note: "Sony's own $40-off Black Friday price at PlayStation Direct." },
+  { id: "logitech-g29", name: "Logitech G29 Racing Wheel & Pedals", store: "PlayStation Direct", cat: "Gaming", price: 199.99, was: 299.99, src: "gamedaily", note: "A third off the standard sim-racing starter wheel, read on PlayStation Direct." },
+  { id: "dualsense-edge", name: "Sony DualSense Edge Controller (PS5)", store: "Amazon", cat: "Gaming", price: 169, was: 199.99, src: "ultragamerz", note: "Only 15% off — labelled Modest honestly. UltraGamerz notes this controller almost never moves at all." },
+  { id: "quest-3s", name: "Meta Quest 3S 128GB VR Headset", store: "Best Buy", cat: "Gaming", price: 297.49, was: 349.99, src: "hitech", note: "Doorbuster with a $50 gift card — but trackers report it selling out, so check stock before you travel. Thin 15% cut; the gift card is the deal." },
+
+  { id: "s26-ultra-samsung", name: "Samsung Galaxy S26 Ultra (256GB)", store: "Samsung", cat: "Phones & Tablets", price: 1049.99, was: 1399.99, src: "techcity", note: "Samsung's own store: $350 off with no trade-in required, checked Nov 18–26." },
+  { id: "s26-ultra-walmart", name: "Samsung Galaxy S26 Ultra (256GB)", store: "Walmart", cat: "Phones & Tablets", price: 971, was: 1399.99, src: "phoneprices", note: "Walmart undercuts Samsung's own store by $79 (Tom's Guide report via HiTechReports) — compare before you buy." },
+  { id: "pixel-11", name: "Google Pixel 11 (Unlocked)", store: "Amazon", cat: "Phones & Tablets", price: 699, was: 899, src: "couponflick", note: "$200 off unlocked with no plan attached — the clean way to buy a Pixel this week." },
+  { id: "iphone-air", name: "Apple iPhone Air (256GB, Unlocked)", store: "Best Buy", cat: "Phones & Tablets", price: 749.99, was: 1099.99, src: "phoneprices", note: "Best Buy cut $350 on Nov 26 (TechRadar report) — unusually deep for a current iPhone." },
+  { id: "z-fold-8", name: "Samsung Galaxy Z Fold 8 (512GB)", store: "Amazon", cat: "Phones & Tablets", price: 1750, was: 2100, src: "phoneprices", note: "$350 off sounds big; at 17% it is a Modest cut on a $2,100 phone. Labelled so." },
+
+  { id: "roborock-qrevo", name: "Roborock Qrevo S Pro Robot Vacuum & Mop", store: "Amazon", cat: "Kitchen & Home", price: 379.99, was: 699.99, src: "popsci", note: "PopSci's checked list gives the full picture: $320 off, 46% — a strong robot-vacuum price." },
+  { id: "vitamix-5200", name: "Vitamix 5200 Blender", store: "Amazon", cat: "Kitchen & Home", price: 299.95, was: 499.95, src: "popsci", note: "Product Bible: $45 under its Prime Day price and ~$140 under its long-run average." },
+  { id: "instant-pot-pro", name: "Instant Pot Pro 6-Quart Pressure Cooker", store: "Amazon", cat: "Kitchen & Home", price: 99.99, was: 169.99, src: "popsci", note: "41% off in PopSci's checked kitchen list — under $100 for the Pro, not the base Duo." },
+  { id: "instant-vortex-mini", name: "Instant Pot Vortex Plus Mini 4-Qt Air Fryer", store: "Amazon", cat: "Kitchen & Home", price: 59.99, was: 129.99, src: "popsci", note: "54% off — the cheapest verified air-fryer deal from a major brand this week." },
+  { id: "breville-barista", name: "Breville Barista Express Espresso Machine", store: "Amazon", cat: "Kitchen & Home", price: 494.95, was: 699.95, src: "popsci", note: "$205 off in PopSci's top picks; espresso machines rarely pass 30% outside this week." },
+
+  // --- Same product, second store: the comparison is the point ---
+  { id: "sony-xm6-bestbuy", name: "Sony WH-1000XM6 Wireless Noise Cancelling", store: "Best Buy", cat: "Audio", price: 348, was: 459.99, src: "cnn", note: "CNN lists the XM6 at $348 at Best Buy too — identical to Amazon, so buy on pickup convenience." },
+  { id: "beats-studio-amazon", name: "Beats Studio Pro Headphones", store: "Amazon", cat: "Audio", price: 139.95, was: 299.99, src: "productbible", note: "A real 53% cut at Amazon — but Walmart has the same headphones at $99. Compare first." },
+  { id: "switch2-walmart", name: "Nintendo Switch 2 + Mario Kart World Bundle", store: "Walmart", cat: "Gaming", price: 499.99, was: 549.99, src: "hitech", note: "Nintendo's official bundle price runs at Walmart too (Nov 22–Dec 5) — 99 cents over Amazon." },
+  { id: "kindle-amazon", name: "Amazon Kindle Paperwhite (16GB)", store: "Amazon", cat: "Phones & Tablets", price: 129.99, was: 199.99, src: "popsci", note: "Amazon's own price matches Target's $129.99 exactly — no store advantage either way." },
+  { id: "macbook-air-amazon", name: "Apple MacBook Air 13\" (M5, 16GB, 512GB)", store: "Amazon", cat: "Laptops & PC", price: 1049, was: 1299, src: "finance20", note: "Amazon matches Best Buy's $1,049 (list $1,299) — the M5 Air price is uniform this week." },
 ];
