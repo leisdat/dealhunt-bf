@@ -12,9 +12,9 @@
 
 <header class="hero">
   <p class="brand">🔎 DealHunt <span>BF</span></p>
-  <h1>Real Black Friday deals.<br>Checked, priced, compared, graded honestly.</h1>
-  <p class="sub">Every deal below was found and price-checked on 27 Nov 2026 in a named source that lists the store and both prices. When the same product sells at two stores, we show both prices and tell you which is cheaper. Deep cuts get a <em>Real Deal</em> badge — thin ones get labelled <em>Modest</em>. No placeholders, no invented prices, no sponsored slots.</p>
-  <div id="stats" class="stats" aria-label="Board statistics"></div>
+  <h1>Real Black Friday deals, graded honestly.</h1>
+  <p class="sub">Every deal below was found and price-checked on 27 Nov 2026 in a named source that lists the store and both prices. When the same product sells at two stores, we show both prices and tell you which is cheaper. Deep cuts get a <em>Real Deal</em> badge — thin ones get labelled <em>Modest</em>. No placeholders, no invented prices.</p>
+  <p id="stats" class="stats" aria-label="Board statistics"></p>
 </header>
 
 <section class="steals-wrap" id="steals-wrap" aria-labelledby="steals-title">
@@ -22,43 +22,41 @@
   <ol id="steals" class="steals"></ol>
 </section>
 
-<div class="controls-sticky">
-  <section class="controls" aria-label="Search and filters">
-    <label class="search">Search deals
-      <input id="f-search" type="search" placeholder="Try “OLED”, “AirPods”, “LEGO”…" autocomplete="off">
-    </label>
-    <label>Category
-      <select id="f-category"></select>
-    </label>
-    <label>Store
-      <select id="f-store"></select>
-    </label>
-    <label>Verdict
-      <select id="f-verdict"></select>
-    </label>
-    <label>Min. discount <span id="discount-label">0%+</span>
-      <input id="f-discount" type="range" min="0" max="60" step="5" value="0" aria-describedby="discount-label">
-    </label>
-    <label>Sort by
-      <select id="f-sort">
-        <option value="discount">Biggest discount %</option>
-        <option value="savings">Biggest saving $</option>
-        <option value="priceLow">Price: low to high</option>
-        <option value="priceHigh">Price: high to low</option>
-      </select>
-    </label>
-  </section>
+<section class="controls" aria-label="Search and filters">
+  <label class="search">Search deals
+    <input id="f-search" type="search" placeholder="Try “OLED”, “AirPods”, “LEGO”…" autocomplete="off">
+  </label>
+  <label>Category
+    <select id="f-category"></select>
+  </label>
+  <label>Store
+    <select id="f-store"></select>
+  </label>
+  <label>Verdict
+    <select id="f-verdict"></select>
+  </label>
+  <label>Min. discount <span id="discount-label">0%+</span>
+    <input id="f-discount" type="range" min="0" max="60" step="5" value="0" aria-describedby="discount-label">
+  </label>
+  <label>Sort by
+    <select id="f-sort">
+      <option value="discount">Biggest discount %</option>
+      <option value="savings">Biggest saving $</option>
+      <option value="priceLow">Price: low to high</option>
+      <option value="priceHigh">Price: high to low</option>
+    </select>
+  </label>
+</section>
 
-  <nav class="chips" aria-label="Quick categories">
-    <button type="button" data-quick="All">All</button>
-    <button type="button" data-quick="TVs">TVs</button>
-    <button type="button" data-quick="Audio">Audio</button>
-    <button type="button" data-quick="Gaming">Gaming</button>
-    <button type="button" data-quick="Smart Home">Smart Home</button>
-    <button type="button" data-quick="Kitchen & Home">Kitchen &amp; Home</button>
-    <button type="button" data-quick="Toys">Toys</button>
-  </nav>
-</div>
+<nav class="chips" aria-label="Quick categories">
+  <button type="button" data-quick="All">All</button>
+  <button type="button" data-quick="TVs">TVs</button>
+  <button type="button" data-quick="Audio">Audio</button>
+  <button type="button" data-quick="Gaming">Gaming</button>
+  <button type="button" data-quick="Smart Home">Smart Home</button>
+  <button type="button" data-quick="Kitchen & Home">Kitchen &amp; Home</button>
+  <button type="button" data-quick="Toys">Toys</button>
+</nav>
 
 <p id="count" class="count" role="status" aria-live="polite"></p>
 

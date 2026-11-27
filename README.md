@@ -54,7 +54,7 @@ kit's file, unchanged).
 ## Layout
 
 - `app/index.html` — page structure and controls
-- `app/style.css` — the original midnight-sale theme
+- `app/style.css` — the warm cream theme: serif headlines, pill chips, pastel tiles
 - `app/deals.js` — the 76 checked deals and their sources
 - `app/verdict.js` — the deal-verdict rule
 - `app/filters.js` — search / filter / sort logic
