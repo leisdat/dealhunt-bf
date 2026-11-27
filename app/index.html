@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DealHunt BF — Real Black Friday Deals, Checked by Hand</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <p class="brand">🔎 DealHunt <span>BF</span></p>
+  <h1>Real Black Friday deals.<br>Checked, priced, and graded honestly.</h1>
+  <p class="sub">Every deal below was found and price-checked on 27 Nov 2026 in a named source that lists the store and both prices. Deep cuts get a <em>Real Deal</em> badge — thin ones get labelled <em>Modest</em>. No placeholders, no invented prices.</p>
+  <p id="stats" class="stats"></p>
+</header>
+
+<section class="controls" aria-label="Search and filters">
+  <label class="search">Search deals
+    <input id="f-search" type="search" placeholder="Try “OLED”, “AirPods”, “LEGO”…" autocomplete="off">
+  </label>
+  <label>Category
+    <select id="f-category"></select>
+  </label>
+  <label>Store
+    <select id="f-store"></select>
+  </label>
+  <label>Verdict
+    <select id="f-verdict"></select>
+  </label>
+  <label>Min. discount <span id="discount-label">0%+</span>
+    <input id="f-discount" type="range" min="0" max="60" step="5" value="0">
+  </label>
+  <label>Sort by
+    <select id="f-sort">
+      <option value="discount">Biggest discount %</option>
+      <option value="savings">Biggest saving $</option>
+      <option value="priceLow">Price: low to high</option>
+      <option value="priceHigh">Price: high to low</option>
+    </select>
+  </label>
+</section>
+
+<nav class="chips" aria-label="Quick categories">
+  <button type="button" data-quick="All">All</button>
+  <button type="button" data-quick="TVs">TVs</button>
+  <button type="button" data-quick="Audio">Audio</button>
+  <button type="button" data-quick="Gaming">Gaming</button>
+  <button type="button" data-quick="Kitchen & Home">Kitchen &amp; Home</button>
+  <button type="button" data-quick="Toys">Toys</button>
+</nav>
+
+<p id="count" class="count" role="status"></p>
+
+<section id="detail" class="detail" hidden>
+  <button id="detail-close" type="button" aria-label="Close details">✕ Close</button>
+  <div id="detail-body"></div>
+</section>
+
+<main id="grid" class="grid"></main>
+
+<footer>
+  <h2>How we check</h2>
+  <p>Our agent read each price in the source named on the card — retailer Black Friday releases and checked deal roundups from Benzinga, CNN Underscored, AppleInsider, DealNews, Product Bible, Popular Science and others — on 27 Nov 2026 (JST). The card's link opens that source, which names the store; follow it through to the store listing to buy. Prices move fast during Black Friday week: if the store shows a different price, the store wins.</p>
+  <p>DealHunt BF is an original, independent finder. It is not affiliated with Amazon, Best Buy, Walmart, Target or Costco. Product names belong to their makers.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
